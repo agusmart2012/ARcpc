@@ -1830,3 +1830,175 @@ h1 {
   }
   .glass::before { display: none; }
 }
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color-scheme: light;
+    --bg: #eef2f7;
+    --text: #121722;
+    --muted: #465066;
+    --faint: #667084;
+    --accent: #1a56c4;
+    --accent-deep: #143f92;
+    --ink: #071018;
+    --fill: rgb(16 28 48 / 0.04);
+    --fill-strong: rgb(16 28 48 / 0.08);
+    --line: rgb(16 28 48 / 0.12);
+    --glass-tint: rgb(255 255 255 / 0.82);
+    --glass-edge: rgb(255 255 255 / 0.96);
+    --glass-shadow: 0 10px 28px rgb(22 40 72 / 0.12);
+  }
+
+  html, body {
+    background:
+      radial-gradient(120% 70% at 80% -10%, rgb(40 92 190 / 0.14), transparent 52%),
+      radial-gradient(90% 50% at 8% 110%, rgb(18 48 120 / 0.08), transparent 48%),
+      #e4eaf3;
+  }
+
+  ::selection { background: rgb(26 86 196 / 0.22); color: var(--text); }
+
+  .stage-label { color: rgb(18 28 44 / 0.45); }
+
+  .ambient-crest { opacity: 0.1; }
+
+  .app {
+    background:
+      radial-gradient(120% 70% at 88% -8%, rgb(62 118 214 / 0.16), transparent 46%),
+      radial-gradient(80% 50% at 0% 100%, rgb(22 48 110 / 0.08), transparent 50%),
+      var(--bg);
+  }
+
+  .app::after {
+    background: linear-gradient(to top, var(--bg) 0%, var(--bg) var(--dock-gap), rgb(238 242 247 / 0.78) 52%, transparent);
+  }
+
+  .app.is-scrolled .chrome {
+    background: linear-gradient(to bottom, rgb(238 242 247 / 0.8), transparent 85%);
+  }
+
+  .brand.glass,
+  .icon-btn.glass {
+    background: rgb(255 255 255 / 0.9);
+    color: var(--text);
+  }
+
+  .cat {
+    color: var(--muted);
+    background: rgb(255 255 255 / 0.78);
+    box-shadow: inset 0 0 0 0.5px rgb(16 28 48 / 0.1);
+  }
+
+  .cat[aria-selected="true"],
+  .btn.primary,
+  .set.on,
+  .day-pick[aria-pressed="true"] {
+    color: #fff;
+    background: linear-gradient(180deg, #3d7dff, #1a56c4);
+    box-shadow: 0 6px 16px rgb(26 86 196 / 0.24);
+  }
+
+  .pill,
+  .id-badge,
+  .id-chip {
+    background: rgb(16 28 48 / 0.05);
+    box-shadow: inset 0 0 0 0.5px rgb(16 28 48 / 0.1);
+    color: var(--muted);
+  }
+
+  .ring {
+    background: conic-gradient(var(--accent) calc(var(--p) * 1%), rgb(16 28 48 / 0.1) 0);
+    box-shadow: inset 0 0 0 1px rgb(16 28 48 / 0.06);
+  }
+
+  .ring::after { background: #f7f9fc; }
+
+  .btn.ghost,
+  .set,
+  .weight,
+  .time-row input,
+  .gate-modes,
+  .gate-field input,
+  .pick,
+  .day-pick,
+  .stat-cell,
+  .duo-box {
+    background: rgb(16 28 48 / 0.045);
+    box-shadow: inset 0 0 0 0.5px rgb(16 28 48 / 0.1);
+    color: var(--text);
+  }
+
+  .weight::placeholder { color: #8b95a6; }
+
+  .text-btn.danger,
+  .gate-error { color: #c4352b; }
+
+  .progress { background: rgb(16 28 48 / 0.08); }
+
+  .banner {
+    background: rgb(26 86 196 / 0.08);
+    box-shadow: inset 0 0 0 0.5px rgb(26 86 196 / 0.18);
+  }
+
+  .card,
+  .next-card,
+  .week,
+  .notify-card,
+  .id-card {
+    background: rgb(255 255 255 / 0.94);
+    box-shadow: 0 8px 24px rgb(22 40 72 / 0.06), inset 0 0 0 0.5px rgb(16 28 48 / 0.08);
+  }
+
+  .day { box-shadow: inset 0 -0.5px 0 rgb(16 28 48 / 0.08); }
+
+  .week .day:last-child { box-shadow: none; }
+
+  .day.today { background: rgb(26 86 196 / 0.1); }
+
+  .tab-blob {
+    background: rgb(26 86 196 / 0.12);
+    box-shadow: inset 0 0 0 0.5px rgb(26 86 196 / 0.16);
+  }
+
+  .tabs-shell.dragging .tab-blob { background: rgb(26 86 196 / 0.2); }
+
+  .backdrop { background: rgb(18 28 48 / 0.28); }
+
+  .grabber { background: rgb(16 28 48 / 0.22); }
+
+  .gate {
+    background: linear-gradient(180deg, rgb(238 242 247 / 0.15) 0%, rgb(238 242 247 / 0.88) 42%, var(--bg) 100%);
+  }
+
+  .gate-mode[aria-selected="true"],
+  .pick[aria-pressed="true"] {
+    background: rgb(26 86 196 / 0.12);
+    color: var(--text);
+    box-shadow: inset 0 0 0 1px rgb(26 86 196 / 0.35);
+  }
+
+  .player-card {
+    background:
+      radial-gradient(80% 70% at 100% 0%, rgb(50 90 180 / 0.14), transparent 56%),
+      #fff;
+    box-shadow: 0 10px 28px rgb(22 40 72 / 0.08), inset 0 0 0 0.5px rgb(16 28 48 / 0.08);
+  }
+
+  .media-box {
+    background: rgb(26 86 196 / 0.1);
+    box-shadow: inset 0 0 0 0.5px rgb(26 86 196 / 0.18);
+  }
+
+  .switch {
+    background: rgb(16 28 48 / 0.14);
+    box-shadow: inset 0 0 0 0.5px rgb(16 28 48 / 0.08);
+  }
+
+  .switch[aria-pressed="true"] { background: var(--accent-deep); }
+}
+
+@media (prefers-color-scheme: light) and (prefers-reduced-transparency: reduce) {
+  .glass, .cat, .tab-blob {
+    background: #fff;
+  }
+}

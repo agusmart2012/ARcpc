@@ -1,4 +1,4 @@
-const CACHE = "cpc-ar-v21";
+const CACHE = "cpc-ar-v22";
 
 self.addEventListener("install", () => {
   self.skipWaiting();
